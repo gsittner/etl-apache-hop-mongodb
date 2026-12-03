@@ -1,0 +1,20 @@
+{
+  "metadataBaseFolder": "${PROJECT_HOME}/metadata",
+  "unitTestsBasePath": "${PROJECT_HOME}",
+  "dataSetsCsvFolder": "${PROJECT_HOME}/datasets",
+  "enforcingExecutionInHome": true,
+  "config": {
+    "variables": [
+      {
+        "name": "RAW_DATA_DIR",
+        "value": "${PROJECT_HOME}/../data/raw",
+        "description": "Carpeta con los archivos CSV crudos de Olist"
+      },
+      {
+        "name": "REJECTED_DATA_DIR",
+        "value": "${PROJECT_HOME}/../data/rejected",
+        "description": "Carpeta de auditoría para registros rechazados por calidad"
+      }
+    ]
+  }
+}

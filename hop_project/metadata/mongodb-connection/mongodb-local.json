@@ -1,0 +1,21 @@
+{
+  "authenticationDatabaseName": "",
+  "authenticationMechanism": "PLAIN",
+  "authenticationPassword": "",
+  "authenticationUser": "",
+  "connectTimeoutMs": "10000",
+  "connectionType": "STANDARD",
+  "dbName": "bigdata_ecommerce",
+  "hostname": "127.0.0.1",
+  "journaled": true,
+  "name": "mongodb-local",
+  "port": "27017",
+  "readPrefTagSets": "",
+  "readPreference": "PRIMARY",
+  "replicationTimeoutMs": "",
+  "socketTimeoutMs": "30000",
+  "usingAllReplicaSetMembers": false,
+  "usingSslSocketFactory": false,
+  "virtualPath": "",
+  "writeConcern": ""
+}

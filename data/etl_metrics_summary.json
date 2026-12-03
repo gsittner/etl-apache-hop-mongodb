@@ -1,0 +1,807 @@
+{
+  "counts": {
+    "raw_csv_total_rows": 553161,
+    "raw_orders": 99441,
+    "rejected_orders": 2971,
+    "rejected_by_status": {
+      "invoiced": 314,
+      "shipped": 1107,
+      "processing": 301,
+      "unavailable": 609,
+      "canceled": 625,
+      "delivered": 8,
+      "created": 5,
+      "approved": 2
+    },
+    "mongodb_pedidos_enriquecidos": 96470,
+    "mongodb_resumen_sla_regional": 81,
+    "mongodb_resumen_categorias_flete": 523
+  },
+  "sample_bson_document": {
+    "order_id": "e481f51cbdc54678b7cc49136f2d6af7",
+    "fechas": {
+      "compra": "2017-10-02 13:56:33",
+      "entrega_real": "2017-10-11 00:25:13",
+      "entrega_estimada": "2017-10-18 03:00:00",
+      "anio": 2017,
+      "mes": 10
+    },
+    "cliente": {
+      "id_unico": "7c396fd4830fd04220f754e42b4e5bff",
+      "ciudad": "Sao Paulo",
+      "estado": "SP"
+    },
+    "pedido": {
+      "categoria_principal": "housewares",
+      "cantidad_items": 1,
+      "peso_total_g": 500.0
+    },
+    "finanzas": {
+      "subtotal_productos_brl": 29.99,
+      "costo_flete_brl": 8.72,
+      "total_pagado_brl": 38.71,
+      "ratio_flete_pct": 29.07635878626209,
+      "tramo_flete": "FLETE_MEDIO_15_30PCT",
+      "metodo_pago": "credit_card",
+      "cuotas": 1
+    },
+    "logistica_sla": {
+      "dias_entrega_real": 8.0,
+      "desvio_sla_dias": -8.0,
+      "estado_sla": "ANTES_O_A_TIEMPO"
+    },
+    "satisfaccion": {
+      "puntaje_resena": 4.0,
+      "cantidad_resenas": 1
+    }
+  },
+  "sla_stats": [
+    {
+      "_id": "ANTES_O_A_TIEMPO",
+      "ordenes": 89936,
+      "estrellas_prom": 4.290589164793966,
+      "dias_entrega_prom": 10.941113680839708,
+      "desvio_sla_prom": -13.510262853584772,
+      "ratio_flete_prom": 30.765339134150555,
+      "facturacion_brl": 12234324.59,
+      "flete_brl": 2033178.11
+    },
+    {
+      "_id": "DEMORA_LEVE_1_5D",
+      "ordenes": 2770,
+      "estrellas_prom": 2.9887950036737694,
+      "dias_entrega_prom": 24.311552346570398,
+      "desvio_sla_prom": 2.6938628158844766,
+      "ratio_flete_prom": 31.50687764332056,
+      "facturacion_brl": 396463.19,
+      "flete_brl": 65908.81
+    },
+    {
+      "_id": "DEMORA_CRITICA_MAS_5D",
+      "ordenes": 3764,
+      "estrellas_prom": 1.7384531292702925,
+      "dias_entrega_prom": 40.974495217853345,
+      "desvio_sla_prom": 16.453241232731138,
+      "ratio_flete_prom": 32.09677125833045,
+      "facturacion_brl": 589461.15,
+      "flete_brl": 99058.98
+    }
+  ],
+  "curva_desvio": [
+    {
+      "_id": -20.0,
+      "ordenes": 2949,
+      "estrellas_prom": 4.368769074262461
+    },
+    {
+      "_id": -19.0,
+      "ordenes": 2693,
+      "estrellas_prom": 4.356851095432603
+    },
+    {
+      "_id": -18.0,
+      "ordenes": 3116,
+      "estrellas_prom": 4.330551989730424
+    },
+    {
+      "_id": -17.0,
+      "ordenes": 3398,
+      "estrellas_prom": 4.3375515008828724
+    },
+    {
+      "_id": -16.0,
+      "ordenes": 3888,
+      "estrellas_prom": 4.332818930041152
+    },
+    {
+      "_id": -15.0,
+      "ordenes": 5318,
+      "estrellas_prom": 4.348815344114329
+    },
+    {
+      "_id": -14.0,
+      "ordenes": 7090,
+      "estrellas_prom": 4.329313587212035
+    },
+    {
+      "_id": -13.0,
+      "ordenes": 5926,
+      "estrellas_prom": 4.337748903138711
+    },
+    {
+      "_id": -12.0,
+      "ordenes": 4526,
+      "estrellas_prom": 4.310760053026955
+    },
+    {
+      "_id": -11.0,
+      "ordenes": 4592,
+      "estrellas_prom": 4.302664053426248
+    },
+    {
+      "_id": -10.0,
+      "ordenes": 4618,
+      "estrellas_prom": 4.3327197921178
+    },
+    {
+      "_id": -9.0,
+      "ordenes": 4606,
+      "estrellas_prom": 4.292987407729049
+    },
+    {
+      "_id": -8.0,
+      "ordenes": 4800,
+      "estrellas_prom": 4.257083333333333
+    },
+    {
+      "_id": -7.0,
+      "ordenes": 4815,
+      "estrellas_prom": 4.256282450674974
+    },
+    {
+      "_id": -6.0,
+      "ordenes": 3603,
+      "estrellas_prom": 4.246738828753816
+    },
+    {
+      "_id": -5.0,
+      "ordenes": 2208,
+      "estrellas_prom": 4.195652173913044
+    },
+    {
+      "_id": -4.0,
+      "ordenes": 1903,
+      "estrellas_prom": 4.146610614818707
+    },
+    {
+      "_id": -3.0,
+      "ordenes": 1715,
+      "estrellas_prom": 4.1201166180758015
+    },
+    {
+      "_id": -2.0,
+      "ordenes": 1540,
+      "estrellas_prom": 4.125
+    },
+    {
+      "_id": -1.0,
+      "ordenes": 1450,
+      "estrellas_prom": 4.1579310344827585
+    },
+    {
+      "_id": 0.0,
+      "ordenes": 1280,
+      "estrellas_prom": 4.035546875
+    },
+    {
+      "_id": 1.0,
+      "ordenes": 820,
+      "estrellas_prom": 3.731707317073171
+    },
+    {
+      "_id": 2.0,
+      "ordenes": 536,
+      "estrellas_prom": 3.1791044776119404
+    },
+    {
+      "_id": 3.0,
+      "ordenes": 496,
+      "estrellas_prom": 2.683467741935484
+    },
+    {
+      "_id": 4.0,
+      "ordenes": 436,
+      "estrellas_prom": 2.4977064220183487
+    },
+    {
+      "_id": 5.0,
+      "ordenes": 434,
+      "estrellas_prom": 2.192396313364055
+    },
+    {
+      "_id": 6.0,
+      "ordenes": 407,
+      "estrellas_prom": 1.8108108108108107
+    },
+    {
+      "_id": 7.0,
+      "ordenes": 471,
+      "estrellas_prom": 1.9171974522292994
+    },
+    {
+      "_id": 8.0,
+      "ordenes": 330,
+      "estrellas_prom": 1.709090909090909
+    },
+    {
+      "_id": 9.0,
+      "ordenes": 219,
+      "estrellas_prom": 1.6666666666666667
+    },
+    {
+      "_id": 10.0,
+      "ordenes": 207,
+      "estrellas_prom": 1.5821256038647342
+    },
+    {
+      "_id": 11.0,
+      "ordenes": 177,
+      "estrellas_prom": 1.7259887005649717
+    },
+    {
+      "_id": 12.0,
+      "ordenes": 155,
+      "estrellas_prom": 1.664516129032258
+    },
+    {
+      "_id": 13.0,
+      "ordenes": 189,
+      "estrellas_prom": 1.7354497354497354
+    },
+    {
+      "_id": 14.0,
+      "ordenes": 169,
+      "estrellas_prom": 1.5917159763313609
+    },
+    {
+      "_id": 15.0,
+      "ordenes": 155,
+      "estrellas_prom": 1.7096774193548387
+    },
+    {
+      "_id": 16.0,
+      "ordenes": 94,
+      "estrellas_prom": 1.675531914893617
+    },
+    {
+      "_id": 17.0,
+      "ordenes": 89,
+      "estrellas_prom": 1.6741573033707866
+    },
+    {
+      "_id": 18.0,
+      "ordenes": 73,
+      "estrellas_prom": 1.726027397260274
+    },
+    {
+      "_id": 19.0,
+      "ordenes": 74,
+      "estrellas_prom": 1.5135135135135136
+    },
+    {
+      "_id": 20.0,
+      "ordenes": 86,
+      "estrellas_prom": 1.6453488372093024
+    }
+  ],
+  "matriz_flete_sla": [
+    {
+      "_id": {
+        "estado_sla": "ANTES_O_A_TIEMPO",
+        "tramo_flete": "FLETE_ALTO_MAS_30PCT"
+      },
+      "ordenes": 31528,
+      "estrellas_prom": 4.253981416512513,
+      "flete_pct_prom": 58.116216595047675,
+      "ticket_prom_brl": 53.034896599847755
+    },
+    {
+      "_id": {
+        "estado_sla": "ANTES_O_A_TIEMPO",
+        "tramo_flete": "FLETE_BAJO_MENOS_15PCT"
+      },
+      "ordenes": 27144,
+      "estrellas_prom": 4.332147884715122,
+      "flete_pct_prom": 9.389186499915192,
+      "ticket_prom_brl": 269.5859486442676
+    },
+    {
+      "_id": {
+        "estado_sla": "ANTES_O_A_TIEMPO",
+        "tramo_flete": "FLETE_MEDIO_15_30PCT"
+      },
+      "ordenes": 31264,
+      "estrellas_prom": 4.291424130353219,
+      "flete_pct_prom": 21.742687602565358,
+      "ticket_prom_brl": 103.7806864124872
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_CRITICA_MAS_5D",
+        "tramo_flete": "FLETE_ALTO_MAS_30PCT"
+      },
+      "ordenes": 1389,
+      "estrellas_prom": 1.7440915805022157,
+      "flete_pct_prom": 59.60135783878254,
+      "ticket_prom_brl": 60.43974082073434
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_CRITICA_MAS_5D",
+        "tramo_flete": "FLETE_BAJO_MENOS_15PCT"
+      },
+      "ordenes": 1106,
+      "estrellas_prom": 1.716355140186916,
+      "flete_pct_prom": 9.38510076319561,
+      "ticket_prom_brl": 319.22675406871605
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_CRITICA_MAS_5D",
+        "tramo_flete": "FLETE_MEDIO_15_30PCT"
+      },
+      "ordenes": 1269,
+      "estrellas_prom": 1.751417004048583,
+      "flete_pct_prom": 21.785689152239954,
+      "ticket_prom_brl": 120.13046493301812
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_LEVE_1_5D",
+        "tramo_flete": "FLETE_ALTO_MAS_30PCT"
+      },
+      "ordenes": 974,
+      "estrellas_prom": 2.908333333333333,
+      "flete_pct_prom": 60.484870887757275,
+      "ticket_prom_brl": 55.772094455852155
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_LEVE_1_5D",
+        "tramo_flete": "FLETE_BAJO_MENOS_15PCT"
+      },
+      "ordenes": 858,
+      "estrellas_prom": 3.0220500595947555,
+      "flete_pct_prom": 9.22911892039592,
+      "ticket_prom_brl": 277.98946386946386
+    },
+    {
+      "_id": {
+        "estado_sla": "DEMORA_LEVE_1_5D",
+        "tramo_flete": "FLETE_MEDIO_15_30PCT"
+      },
+      "ordenes": 938,
+      "estrellas_prom": 3.0422535211267605,
+      "flete_pct_prom": 21.794459268254446,
+      "ticket_prom_brl": 110.47570362473348
+    }
+  ],
+  "estados_kpi": [
+    {
+      "_id": "AL",
+      "ordenes": 397,
+      "atrasados": 85,
+      "criticos_mas_5d": 51,
+      "dias_entrega_prom": 24.50125944584383,
+      "ratio_flete_prom": 46.827085516418755,
+      "estrellas_prom": 3.8527918781725887,
+      "facturacion_brl": 78855.72,
+      "tasa_atraso_pct": 21.41057934508816,
+      "tasa_critica_pct": 12.846347607052897
+    },
+    {
+      "_id": "MA",
+      "ordenes": 717,
+      "atrasados": 125,
+      "criticos_mas_5d": 74,
+      "dias_entrega_prom": 21.511854951185494,
+      "ratio_flete_prom": 53.724953386502804,
+      "estrellas_prom": 3.833567415730337,
+      "facturacion_brl": 117009.38,
+      "tasa_atraso_pct": 17.433751743375176,
+      "tasa_critica_pct": 10.320781032078104
+    },
+    {
+      "_id": "SE",
+      "ordenes": 335,
+      "atrasados": 51,
+      "criticos_mas_5d": 39,
+      "dias_entrega_prom": 21.46268656716418,
+      "ratio_flete_prom": 46.20177617348656,
+      "estrellas_prom": 3.907185628742515,
+      "facturacion_brl": 56574.19,
+      "tasa_atraso_pct": 15.223880597014924,
+      "tasa_critica_pct": 11.641791044776118
+    },
+    {
+      "_id": "PI",
+      "ordenes": 476,
+      "atrasados": 66,
+      "criticos_mas_5d": 35,
+      "dias_entrega_prom": 19.394957983193276,
+      "ratio_flete_prom": 50.29223210824479,
+      "estrellas_prom": 3.9936305732484074,
+      "facturacion_brl": 84721.0,
+      "tasa_atraso_pct": 13.865546218487395,
+      "tasa_critica_pct": 7.352941176470589
+    },
+    {
+      "_id": "CE",
+      "ordenes": 1279,
+      "atrasados": 176,
+      "criticos_mas_5d": 131,
+      "dias_entrega_prom": 21.200156372165754,
+      "ratio_flete_prom": 42.672491121683166,
+      "estrellas_prom": 3.941869599371563,
+      "facturacion_brl": 219757.38,
+      "tasa_atraso_pct": 13.76075058639562,
+      "tasa_critica_pct": 10.242376856919469
+    },
+    {
+      "_id": "RR",
+      "ordenes": 41,
+      "atrasados": 5,
+      "criticos_mas_5d": 4,
+      "dias_entrega_prom": 29.341463414634145,
+      "ratio_flete_prom": 60.072636429955544,
+      "estrellas_prom": 3.902439024390244,
+      "facturacion_brl": 7057.47,
+      "tasa_atraso_pct": 12.195121951219512,
+      "tasa_critica_pct": 9.75609756097561
+    },
+    {
+      "_id": "BA",
+      "ordenes": 3256,
+      "atrasados": 396,
+      "criticos_mas_5d": 247,
+      "dias_entrega_prom": 19.278562653562652,
+      "ratio_flete_prom": 38.54765171493152,
+      "estrellas_prom": 3.930009290802106,
+      "facturacion_brl": 493584.14,
+      "tasa_atraso_pct": 12.162162162162163,
+      "tasa_critica_pct": 7.585995085995085
+    },
+    {
+      "_id": "RJ",
+      "ordenes": 12350,
+      "atrasados": 1495,
+      "criticos_mas_5d": 1063,
+      "dias_entrega_prom": 15.237004048582996,
+      "ratio_flete_prom": 31.56340408130125,
+      "estrellas_prom": 3.965140720115743,
+      "facturacion_brl": 1759651.1300000001,
+      "tasa_atraso_pct": 12.105263157894736,
+      "tasa_critica_pct": 8.607287449392713
+    },
+    {
+      "_id": "PA",
+      "ordenes": 946,
+      "atrasados": 106,
+      "criticos_mas_5d": 78,
+      "dias_entrega_prom": 23.725158562367866,
+      "ratio_flete_prom": 46.276095417167916,
+      "estrellas_prom": 3.909967845659164,
+      "facturacion_brl": 174470.59,
+      "tasa_atraso_pct": 11.20507399577167,
+      "tasa_critica_pct": 8.24524312896406
+    },
+    {
+      "_id": "ES",
+      "ordenes": 1995,
+      "atrasados": 214,
+      "criticos_mas_5d": 123,
+      "dias_entrega_prom": 15.723809523809523,
+      "ratio_flete_prom": 34.62328211626505,
+      "estrellas_prom": 4.079735906551549,
+      "facturacion_brl": 268643.45,
+      "tasa_atraso_pct": 10.726817042606516,
+      "tasa_critica_pct": 6.165413533834586
+    },
+    {
+      "_id": "PB",
+      "ordenes": 517,
+      "atrasados": 54,
+      "criticos_mas_5d": 33,
+      "dias_entrega_prom": 20.38878143133462,
+      "ratio_flete_prom": 49.84192244632078,
+      "estrellas_prom": 4.076171875,
+      "facturacion_brl": 112586.82,
+      "tasa_atraso_pct": 10.444874274661508,
+      "tasa_critica_pct": 6.382978723404255
+    },
+    {
+      "_id": "TO",
+      "ordenes": 274,
+      "atrasados": 27,
+      "criticos_mas_5d": 15,
+      "dias_entrega_prom": 17.598540145985403,
+      "ratio_flete_prom": 49.39971489357216,
+      "estrellas_prom": 4.153846153846154,
+      "facturacion_brl": 48402.51,
+      "tasa_atraso_pct": 9.854014598540147,
+      "tasa_critica_pct": 5.474452554744526
+    },
+    {
+      "_id": "MS",
+      "ordenes": 701,
+      "atrasados": 68,
+      "criticos_mas_5d": 38,
+      "dias_entrega_prom": 15.544935805991441,
+      "ratio_flete_prom": 33.690448970756336,
+      "estrellas_prom": 4.160228898426324,
+      "facturacion_brl": 115429.97,
+      "tasa_atraso_pct": 9.700427960057063,
+      "tasa_critica_pct": 5.420827389443652
+    },
+    {
+      "_id": "PE",
+      "ordenes": 1593,
+      "atrasados": 153,
+      "criticos_mas_5d": 105,
+      "dias_entrega_prom": 18.3954802259887,
+      "ratio_flete_prom": 43.36648184992488,
+      "estrellas_prom": 4.082963901203294,
+      "facturacion_brl": 251889.49,
+      "tasa_atraso_pct": 9.6045197740113,
+      "tasa_critica_pct": 6.591337099811676
+    },
+    {
+      "_id": "RN",
+      "ordenes": 474,
+      "atrasados": 44,
+      "criticos_mas_5d": 30,
+      "dias_entrega_prom": 19.223628691983123,
+      "ratio_flete_prom": 49.399439828165924,
+      "estrellas_prom": 4.149681528662421,
+      "facturacion_brl": 82105.66,
+      "tasa_atraso_pct": 9.282700421940929,
+      "tasa_critica_pct": 6.329113924050633
+    },
+    {
+      "_id": "SC",
+      "ordenes": 3546,
+      "atrasados": 291,
+      "criticos_mas_5d": 152,
+      "dias_entrega_prom": 14.902989283699943,
+      "ratio_flete_prom": 33.01584372343471,
+      "estrellas_prom": 4.133276499005399,
+      "facturacion_brl": 507012.13,
+      "tasa_atraso_pct": 8.206429780033842,
+      "tasa_critica_pct": 4.286520022560632
+    },
+    {
+      "_id": "GO",
+      "ordenes": 1957,
+      "atrasados": 128,
+      "criticos_mas_5d": 72,
+      "dias_entrega_prom": 15.536024527337762,
+      "ratio_flete_prom": 34.23304190607034,
+      "estrellas_prom": 4.10431654676259,
+      "facturacion_brl": 282836.7,
+      "tasa_atraso_pct": 6.540623403168115,
+      "tasa_critica_pct": 3.6791006642820645
+    },
+    {
+      "_id": "RS",
+      "ordenes": 5344,
+      "atrasados": 325,
+      "criticos_mas_5d": 210,
+      "dias_entrega_prom": 15.248502994011975,
+      "ratio_flete_prom": 33.90611262687296,
+      "estrellas_prom": 4.185598948554262,
+      "facturacion_brl": 728718.47,
+      "tasa_atraso_pct": 6.081586826347305,
+      "tasa_critica_pct": 3.929640718562874
+    },
+    {
+      "_id": "MT",
+      "ordenes": 886,
+      "atrasados": 53,
+      "criticos_mas_5d": 35,
+      "dias_entrega_prom": 18.003386004514674,
+      "ratio_flete_prom": 37.647072971303764,
+      "estrellas_prom": 4.146188850967008,
+      "facturacion_brl": 152191.62,
+      "tasa_atraso_pct": 5.981941309255079,
+      "tasa_critica_pct": 3.9503386004514676
+    },
+    {
+      "_id": "DF",
+      "ordenes": 2080,
+      "atrasados": 118,
+      "criticos_mas_5d": 51,
+      "dias_entrega_prom": 12.899038461538462,
+      "ratio_flete_prom": 33.42970368156774,
+      "estrellas_prom": 4.133816425120773,
+      "facturacion_brl": 296498.41,
+      "tasa_atraso_pct": 5.673076923076923,
+      "tasa_critica_pct": 2.451923076923077
+    },
+    {
+      "_id": "MG",
+      "ordenes": 11354,
+      "atrasados": 519,
+      "criticos_mas_5d": 254,
+      "dias_entrega_prom": 11.944953320415712,
+      "ratio_flete_prom": 31.58284674159461,
+      "estrellas_prom": 4.19246787771378,
+      "facturacion_brl": 1552481.83,
+      "tasa_atraso_pct": 4.571076272679233,
+      "tasa_critica_pct": 2.237097058305443
+    },
+    {
+      "_id": "SP",
+      "ordenes": 40494,
+      "atrasados": 1820,
+      "criticos_mas_5d": 820,
+      "dias_entrega_prom": 8.70057292438386,
+      "ratio_flete_prom": 25.14656590717801,
+      "estrellas_prom": 4.246518982102353,
+      "facturacion_brl": 5066562.98,
+      "tasa_atraso_pct": 4.494493011310317,
+      "tasa_critica_pct": 2.0249913567442093
+    },
+    {
+      "_id": "PR",
+      "ordenes": 4923,
+      "atrasados": 199,
+      "criticos_mas_5d": 96,
+      "dias_entrega_prom": 11.938045906967297,
+      "ratio_flete_prom": 33.46828943361443,
+      "estrellas_prom": 4.239591836734694,
+      "facturacion_brl": 666063.51,
+      "tasa_atraso_pct": 4.042250660166565,
+      "tasa_critica_pct": 1.9500304692260817
+    },
+    {
+      "_id": "AC",
+      "ordenes": 80,
+      "atrasados": 3,
+      "criticos_mas_5d": 2,
+      "dias_entrega_prom": 21.0,
+      "ratio_flete_prom": 51.025664723905706,
+      "estrellas_prom": 4.0875,
+      "facturacion_brl": 15930.97,
+      "tasa_atraso_pct": 3.75,
+      "tasa_critica_pct": 2.5
+    },
+    {
+      "_id": "AP",
+      "ordenes": 67,
+      "atrasados": 2,
+      "criticos_mas_5d": 1,
+      "dias_entrega_prom": 27.17910447761194,
+      "ratio_flete_prom": 38.59596745227544,
+      "estrellas_prom": 4.242424242424242,
+      "facturacion_brl": 13374.81,
+      "tasa_atraso_pct": 2.9850746268656714,
+      "tasa_critica_pct": 1.4925373134328357
+    },
+    {
+      "_id": "RO",
+      "ordenes": 243,
+      "atrasados": 7,
+      "criticos_mas_5d": 3,
+      "dias_entrega_prom": 19.28395061728395,
+      "ratio_flete_prom": 57.89991841302326,
+      "estrellas_prom": 4.1652892561983474,
+      "facturacion_brl": 45682.76,
+      "tasa_atraso_pct": 2.880658436213992,
+      "tasa_critica_pct": 1.2345679012345678
+    },
+    {
+      "_id": "AM",
+      "ordenes": 145,
+      "atrasados": 4,
+      "criticos_mas_5d": 2,
+      "dias_entrega_prom": 26.358620689655172,
+      "ratio_flete_prom": 50.412402006274135,
+      "estrellas_prom": 4.243055555555555,
+      "facturacion_brl": 22155.84,
+      "tasa_atraso_pct": 2.7586206896551726,
+      "tasa_critica_pct": 1.3793103448275863
+    }
+  ],
+  "top_categorias": [
+    {
+      "_id": "bed_bath_table",
+      "ordenes": 9167,
+      "atrasados": 689,
+      "estrellas_prom": 4.0113536155202825,
+      "ratio_flete_prom": 27.19216549661388,
+      "facturacion_brl": 1022202.47,
+      "tasa_atraso_pct": 7.516090323988219
+    },
+    {
+      "_id": "health_beauty",
+      "ordenes": 8608,
+      "atrasados": 649,
+      "estrellas_prom": 4.235089153624543,
+      "ratio_flete_prom": 27.885026098516224,
+      "facturacion_brl": 1232074.12,
+      "tasa_atraso_pct": 7.539498141263941
+    },
+    {
+      "_id": "sports_leisure",
+      "ordenes": 7490,
+      "atrasados": 495,
+      "estrellas_prom": 4.233279613215149,
+      "ratio_flete_prom": 28.17902334572507,
+      "facturacion_brl": 955943.87,
+      "tasa_atraso_pct": 6.608811748998665
+    },
+    {
+      "_id": "computers_accessories",
+      "ordenes": 6500,
+      "atrasados": 417,
+      "estrellas_prom": 4.084093368372237,
+      "ratio_flete_prom": 29.794948457759048,
+      "facturacion_brl": 887070.16,
+      "tasa_atraso_pct": 6.415384615384616
+    },
+    {
+      "_id": "furniture_decor",
+      "ordenes": 6213,
+      "atrasados": 446,
+      "estrellas_prom": 4.073698718988163,
+      "ratio_flete_prom": 32.4336524262376,
+      "facturacion_brl": 715568.48,
+      "tasa_atraso_pct": 7.178496700466763
+    },
+    {
+      "_id": "housewares",
+      "ordenes": 5688,
+      "atrasados": 307,
+      "estrellas_prom": 4.204597701149425,
+      "ratio_flete_prom": 37.4073691379519,
+      "facturacion_brl": 617564.75,
+      "tasa_atraso_pct": 5.39732770745429
+    },
+    {
+      "_id": "watches_gifts",
+      "ordenes": 5470,
+      "atrasados": 406,
+      "estrellas_prom": 4.1267034990791895,
+      "ratio_flete_prom": 16.534227081682364,
+      "facturacion_brl": 1163307.35,
+      "tasa_atraso_pct": 7.422303473491773
+    },
+    {
+      "_id": "telephony",
+      "ordenes": 4076,
+      "atrasados": 291,
+      "estrellas_prom": 4.056021717670286,
+      "ratio_flete_prom": 50.79444459991105,
+      "facturacion_brl": 310120.25,
+      "tasa_atraso_pct": 7.139352306182532
+    },
+    {
+      "_id": "auto",
+      "ordenes": 3792,
+      "atrasados": 278,
+      "estrellas_prom": 4.151563328033916,
+      "ratio_flete_prom": 32.1701336778231,
+      "facturacion_brl": 578879.7,
+      "tasa_atraso_pct": 7.331223628691983
+    },
+    {
+      "_id": "toys",
+      "ordenes": 3778,
+      "atrasados": 241,
+      "estrellas_prom": 4.240795090715048,
+      "ratio_flete_prom": 26.054206739327494,
+      "facturacion_brl": 470507.6,
+      "tasa_atraso_pct": 6.379036527263102
+    }
+  ]
+}
