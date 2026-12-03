@@ -1,4 +1,6 @@
-# 📦 Pipeline ETL Big Data con Apache Hop 2.20 y MongoDB 7.0
+﻿# 📦 Pipeline ETL Big Data con Apache Hop 2.20 y MongoDB 7.0
+
+> 🌐 **Presentación Interactiva Online (GitHub Pages):** https://gsittner.github.io/etl-apache-hop-mongodb/
 
 Proyecto integral de Ingeniería de Datos (**ETL: Extract, Transform, Load**) desarrollado sobre el ecosistema real de comercio electrónico **Olist** (**553.161 registros crudos** distribuidos en 7 archivos CSV), orquestado visualmente en **Apache Hop 2.20.0** y persistido como documentos jerárquicos BSON en **MongoDB 7.0**.
 
@@ -92,3 +94,4 @@ Proyecto integral de Ingeniería de Datos (**ETL: Extract, Transform, Load**) de
    - **Consola:** Ejecutar `3_ejecutar_etl_consola.bat`.
 5. **Explorar resultados, tablas y gráficos:**
    - Abrir `Trabajo_ETL_Hop.ipynb` en Jupyter / VS Code / Google Colab, o abrir la presentación HTML interactiva en el navegador.
+
